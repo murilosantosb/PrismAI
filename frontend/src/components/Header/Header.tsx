@@ -13,7 +13,7 @@ export default function Header() {
           priority
         />
       </div>
-      <h1>Olá, como posso te ajudar hoje?</h1>
+      <h1>Olá, como posso ajudar você?</h1>
     </header>
   );
 }
